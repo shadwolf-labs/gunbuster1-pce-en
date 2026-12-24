@@ -4,6 +4,8 @@ English fan translation of *Top o Nerae! GunBuster* Vol. 1 (トップをねら�
 by shadwolf-labs. Version 1.0. Vol. 2 has its own repository:
 [gunbuster2-pce-en](https://github.com/shadwolf-labs/gunbuster2-pce-en).
 
+**Also known as:** Aim for the Top! Gunbuster, Top wo Nerae!. **Platform:** PC Engine CD (TurboGrafx-CD / TurboGrafx-16 CD).
+
 ![Title](screenshots/01_title.png)
 
 | | | |
